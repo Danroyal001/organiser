@@ -182,8 +182,8 @@ Widget _taskListView(
   final DueFilter due = DueFilter.values.firstWhere((DueFilter each) => each.name == dueFilter, orElse: () => DueFilter.any);
   final List<Task> shown = filterTasks(sortTasks(tasks, factsOf), factsOf, status: status, due: due, today: today);
   return DVBox.list(<Widget>[
-    ChoiceRow(label: 'Status', options: <(String, String)>[for (final StatusFilter each in StatusFilter.values) (each.name, each.label)], selected: status.name, onChanged: onStatusFilter),
-    ChoiceRow(label: 'Due', options: <(String, String)>[for (final DueFilter each in DueFilter.values) (each.name, each.label)], selected: due.name, onChanged: onDueFilter),
+    ChoiceRow(label: 'Show status', options: <(String, String)>[for (final StatusFilter each in StatusFilter.values) (each.name, each.label)], selected: status.name, onChanged: onStatusFilter),
+    ChoiceRow(label: 'Show due', options: <(String, String)>[for (final DueFilter each in DueFilter.values) (each.name, each.label)], selected: due.name, onChanged: onDueFilter),
     BodyText(text: '${shown.length} of ${tasks.length} task${tasks.length == 1 ? '' : 's'} shown', size: 14, muted: true),
     if (shown.isEmpty) const BodyText(text: 'No task matches these filters.', muted: true),
     for (final Task task in shown) TaskRow(task: task, today: today, onMove: onMove),
