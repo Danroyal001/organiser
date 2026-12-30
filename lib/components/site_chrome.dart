@@ -82,10 +82,21 @@ Widget _siteHeader(BuildContext context) {
 @DVFunctionalWidget()
 Widget _siteFooter(BuildContext context) {
   final Palette palette = Palette.of(context);
-  return DVBox.wrapLine(const <Widget>[
-    BodyText(text: 'Organiser, by SigmaDev Digital.', size: 14, muted: true),
-    RouteLink(label: 'Privacy', to: DVRoutes.privacy, tooltip: 'What Organiser keeps about you', size: 14),
-    RouteLink(label: 'Terms of use', to: DVRoutes.terms, tooltip: 'The terms of using Organiser', size: 14),
+  return DVBox.wrapLine(<Widget>[
+    const BodyText(text: 'Organiser, by SigmaDev Digital.', size: 14, muted: true),
+    const RouteLink(label: 'Privacy', to: DVRoutes.privacy, tooltip: 'What Organiser keeps about you', size: 14),
+    const RouteLink(label: 'Terms of use', to: DVRoutes.terms, tooltip: 'The terms of using Organiser', size: 14),
+    // Owner, 30 Dec 2026: the copyright is the company's, and a real link
+    // (same tab) to the page of all our apps.
+    DVNavLink.external(
+      'https://tools.sigmadev.digital/',
+      target: DVLinkTarget.sameTab,
+      preview: DVLinkPreview.none,
+      semanticLabel: 'SigmaDev Digital Ltd: more apps',
+      child: DVText('© ${DateTime.now().year} SigmaDev Digital Ltd').modifier(
+        DVModifier().fontFamily(textFont).fontSize(14).color(palette.muted).minimumTapTarget().tooltip('SigmaDev Digital Ltd: more apps'),
+      ),
+    ),
   ], spacing: Space.xl, crossAlign: DVCrossAlign.center, modifier: const DVModifier().border(Border(top: BorderSide(color: palette.rule))).paddingSymmetric(horizontal: isNarrow(context) ? Space.lg : Space.x2, vertical: Space.xl));
 }
 

@@ -7,7 +7,7 @@ import '../dartvel_client/dartvel_client.dart';
 Widget _privacyScreen(BuildContext context) => const PageColumn(
       maxWidth: 760,
       children: <Widget>[
-        PageTitle(title: 'Privacy', lead: 'Last updated 24 December 2026. Organiser is run by SigmaDev Digital (business name BN 8969161, Nigeria). We keep what your workspaces need to work, and nothing else.'),
+        PageTitle(title: 'Privacy', lead: 'Last updated 30 December 2026. Organiser is run by SigmaDev Digital Ltd (RC 10022687, Nigeria). We keep what your workspaces need to work, and nothing else.'),
         SectionTitle(title: 'Without an account'),
         BodyText(text: 'The home page, this page and the terms need no account. Like every website, our server sees your IP address when your browser asks for a page.'),
         SectionTitle(title: 'Your account'),
@@ -29,7 +29,7 @@ Widget _privacyScreen(BuildContext context) => const PageColumn(
 Widget _termsScreen(BuildContext context) => const PageColumn(
       maxWidth: 760,
       children: <Widget>[
-        PageTitle(title: 'Terms of use', lead: 'Last updated 24 December 2026. Organiser is run by SigmaDev Digital (business name BN 8969161, Nigeria). By using it you agree to these terms.'),
+        PageTitle(title: 'Terms of use', lead: 'Last updated 30 December 2026. Organiser is run by SigmaDev Digital Ltd (RC 10022687, Nigeria). By using it you agree to these terms.'),
         SectionTitle(title: 'Accounts and workspaces'),
         BodyText(text: 'Keep your password to yourself. A join code lets anyone who has it into the workspace and its tasks, so share it only with your team.'),
         SectionTitle(title: 'What you write'),
